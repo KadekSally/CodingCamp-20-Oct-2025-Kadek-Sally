@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Website - Mini Project</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">RV</div>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#profile">Our Profile</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#message">Message Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="banner">
+      <div class="container">
+        <h1 id="welcome">Hi, Welcome To Website</h1>
+        <p class="subtitle">Ini adalah website latihan pertama</p>
+        <div class="hero-placeholder">1366×578</div>
+      </div>
+    </section>
+
+    <section id="headquarter" class="hq">
+      <div class="container">
+        <h2>Our Headquarter</h2>
+        <div class="hq-list">
+          <div class="hq-item"><div class="circle"></div><span>Jakarta</span></div>
+          <div class="hq-item"><div class="circle"></div><span>Bandung</span></div>
+          <div class="hq-item"><div class="circle"></div><span>Surabaya</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="message" class="message-section">
+      <div class="container message-grid">
+        <div class="form-card">
+          <h3>Message Us</h3>
+          <form id="contactForm">
+            <label>Nama: <input type="text" id="name" name="name" placeholder="Nama" required /></label>
+            <label>Tanggal Lahir: <input type="date" id="dob" name="dob" required /></label>
+            <fieldset class="gender">
+              <legend>Jenis Kelamin:</legend>
+              <label><input type="radio" name="gender" value="Laki-Laki" checked/> Laki-Laki</label>
+              <label><input type="radio" name="gender" value="Perempuan"/> Perempuan</label>
+            </fieldset>
+            <label>Pesan: <textarea id="userMessage" name="message" rows="5" placeholder="Pesan" required></textarea></label>
+            <button type="submit">Submit</button>
+          </form>
+        </div>
+
+        <div class="result-card">
+          <div id="currentTime"></div>
+          <div id="submittedData" class="submitted-data">
+            <p>Tidak ada data disubmit.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">Created By RevoU</div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
